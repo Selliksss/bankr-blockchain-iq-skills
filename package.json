@@ -1,0 +1,23 @@
+{
+  "name": "bankr-blockchain-iq-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Three Bankr skills that buy Blockchain IQ data over x402 on Base, with the three payment rules Blockchain IQ publishes for agents enforced before anything is signed.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:live": "BIQ_LIVE=1 node --test test/live.test.mjs",
+    "probe": "node scripts/biq-x402.mjs --probe /api/x402/v1/brief",
+    "free": "node scripts/biq-x402.mjs --free-sample"
+  },
+  "dependencies": {
+    "@x402/core": "2.34.0",
+    "@x402/evm": "2.34.0",
+    "@x402/fetch": "2.34.0",
+    "viem": "^2.21.0"
+  }
+}
