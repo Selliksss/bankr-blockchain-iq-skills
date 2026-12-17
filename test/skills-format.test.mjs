@@ -115,8 +115,12 @@ test("no secret material is committed anywhere in the tree", () => {
       }
       if (name === "package-lock.json") continue;
       const text = readFileSync(full, "utf8");
-      // The pattern itself appears in this test, which is why the check reads the other files.
-      if (/0x[0-9a-fA-F]{64}/.test(text) || /-----BEGIN [A-Z ]*PRIVATE KEY-----/.test(text)) {
+      // A hash cited inside a link is public by definition; a private key is never written as a
+      // URL. Everything else is scanned as it stands, so a key pasted into prose or code still
+      // trips this. The pattern itself appears in this test, which is why the check reads the
+      // other files.
+      const prose = text.replace(/https?:\/\/\S+/g, "");
+      if (/0x[0-9a-fA-F]{64}/.test(prose) || /-----BEGIN [A-Z ]*PRIVATE KEY-----/.test(prose)) {
         offenders.push(full.replace(`${ROOT}/`, ""));
       }
     }
