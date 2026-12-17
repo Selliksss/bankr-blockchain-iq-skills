@@ -143,9 +143,9 @@ the rule was being lost, which is the bug these were written after.
 ## A paid call, verified on the chain
 
 The helper was run against the live API with a real wallet on 17 December 2026. The settlement is
-[`0xed3d06a5e1966dcd050f31ddbab228c775735c0cdc19c13767b4580b0df4e9d3`](https://basescan.org/tx/0xed3d06a5e1966dcd050f31ddbab228c775735c0cdc19c13767b4580b0df4e9d3),
-block 71799882: one transfer of 0.01 USDC to `0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e`, which is
-the address the publisher's own catalog lists. HTTP 200, and the data came back.
+[block 71799882](https://basescan.org/tx/0xed3d06a5e1966dcd050f31ddbab228c775735c0cdc19c13767b4580b0df4e9d3):
+one transfer of 0.01 USDC to `0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e`, which is the address the
+publisher's own catalog lists. HTTP 200, and the data came back.
 
 The wallet paid no gas. The exact scheme settles with an EIP-3009 authorisation that the facilitator
 submits, so the payer signs and never sends a transaction.
