@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Clearance">
+  <!-- The Clearance mark: the quartered circle, as it appears in the site header. -->
+  <rect width="64" height="64" rx="12" fill="#000926"/>
+  <g transform="translate(12 12) scale(1.25)">
+    <circle cx="16" cy="16" r="14.5" fill="#000926" stroke="#D6E6F3" stroke-width="3"/>
+    <path d="M16 1.5V16h14.5A14.5 14.5 0 0 0 16 1.5zM16 16v14.5A14.5 14.5 0 0 1 1.5 16z" fill="#D6E6F3"/>
+  </g>
+</svg>

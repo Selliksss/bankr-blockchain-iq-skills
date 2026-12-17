@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "slug": "blockchain-iq-chain-activity",
+  "provider": "Clearance",
+  "providerUrl": "https://agentcrashtest.com",
+  "logo": "logo.svg",
+  "demo": {
+    "title": "demo.sh",
+    "language": "bash",
+    "code": "node scripts/biq-x402.mjs /api/x402/v1/network/bitcoin-network | node scripts/format-chain-activity.mjs --top 3"
+  },
+  "setup": [
+    "Node 18 or newer. From the repository root, install the packages named in SKILL.md: npm install",
+    "Set AGENT_PRIVATE_KEY to a dedicated wallet holding a little USDC on Base, or write one line, EVM_PRIVATE_KEY=0x..., to ~/.config/biq/wallet.env at mode 600",
+    "Optional: node scripts/biq-x402.mjs --probe /api/x402/v1/network/eth shows the $0.03 terms and pays nothing"
+  ],
+  "install": {
+    "type": "external",
+    "provider": "Selliksss",
+    "command": "install the blockchain-iq-chain-activity skill from https://github.com/Selliksss/bankr-blockchain-iq-skills/tree/main/skills/blockchain-iq-chain-activity",
+    "reference": null
+  }
+}
