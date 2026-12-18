@@ -16,8 +16,9 @@ Agent Kit, Vercel AI SDK, **Bankr skills package, minimum of 3 skills**). Entrie
 | `blockchain-iq-x402-seller-history` | One seller wallet's daily record, up to 90 days | **$0.05** | Has this seller been steady, or does its grade flicker? |
 | `blockchain-iq-chain-activity` | One chain's network dashboard, any of 21 chains | **$0.03** | How busy is this chain, and what moved this week? |
 
-The first two are the reason the package exists. Blockchain IQ runs a daily **unpaid** probe of
-74,391 x402 resources and grades how each one answers the x402 handshake. Its own published
+The first two are the reason the package exists. Blockchain IQ runs a daily **unpaid** probe and
+grades how each listed endpoint answered the x402 handshake. The day this was written its roster
+carried 3,748 sellers, and 50,420 of the index's resources had been probed. Its own published
 description of the whole API says it plainly:
 
 > A conformance grade describes how a listed endpoint answered the x402 handshake on the probe day.
