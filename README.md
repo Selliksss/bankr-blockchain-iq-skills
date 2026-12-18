@@ -51,6 +51,10 @@ before anything is signed:
 A refusal names the rule that refused it and exits `2`. Nothing is signed. The budget records what
 settled and never what was attempted, so a refused call costs the budget nothing.
 
+The exit codes are distinct on purpose, so a script can tell the three apart: `2` a rule refused,
+`1` a fault, `3` nothing to pay with. A refusal is a value with the rule in it, not an exception,
+and a formatter downstream relays it rather than reporting the refusal as empty data.
+
 The terms are read once before the client is asked to pay, on a request that costs nothing, and the
 three rules are applied there. The client applies them again as it pays. The check happens twice
 because of an ordering detail worth knowing: the x402 client runs its own spend controls *before* it
